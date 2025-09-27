@@ -1,0 +1,2 @@
+D:/Service man app/Service man app/android/app/.cxx/RelWithDebInfo/3y723j4t/x86_64/CMakeFiles/edit_cache.dir
+D:/Service man app/Service man app/android/app/.cxx/RelWithDebInfo/3y723j4t/x86_64/CMakeFiles/rebuild_cache.dir
